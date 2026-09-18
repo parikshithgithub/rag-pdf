@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env / secrets
+.env
+
+# Data & generated index (regenerate with `python -m src.ingest`)
+data/*.pdf
+index/*
+!index/.gitkeep
+
+# IDE
+.vscode/
+.idea/

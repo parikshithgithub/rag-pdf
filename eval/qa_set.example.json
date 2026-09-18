@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What command builds the FAISS index?",
+    "expected_source": "your_doc.pdf"
+  },
+  {
+    "question": "How do I configure the chunk size?",
+    "expected_source": "your_doc.pdf"
+  }
+]
